@@ -1,4 +1,5 @@
-<img width="600" height="450" alt="coffee" src="https://github.com/user-attachments/assets/72ee3521-6505-4f07-a477-24fe1faeeaf2" />
+<img width="736" height="1104" alt="_Every Sip Tells A Story_ _ Cozy Coffee Poster Graphic" src="https://github.com/user-attachments/assets/cab88b47-c566-4c48-9ac6-57ebc8fca16a" />
+
 # Bright-Coffee-Case-Study-
 Analysing CEO Sales Trade
 
