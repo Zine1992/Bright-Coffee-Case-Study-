@@ -1,3 +1,4 @@
+<img width="600" height="450" alt="coffee" src="https://github.com/user-attachments/assets/72ee3521-6505-4f07-a477-24fe1faeeaf2" />
 # Bright-Coffee-Case-Study-
 Analysing CEO Sales Trade
 
